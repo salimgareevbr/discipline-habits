@@ -1,4 +1,4 @@
-const CACHE = 'discipline-v6';
+const CACHE = 'discipline-v7';
 const ASSETS = [
   "./",
   "./index.html",
